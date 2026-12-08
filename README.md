@@ -4,6 +4,14 @@ Proyek Pengolahan Sinyal Elektronik Hidung (E-Nose) untuk menganalisis perubahan
 
 > Status: **starter scaffold / inisialisasi proyek**. Dataset sudah diaudit secara struktural. Implementasi DSP, model, backend Rust, GUI Qt/QML, pengujian, dan laporan akan dikembangkan bertahap.
 
+## Identitas Penyusun
+
+- **Nama:** Tiesto Jonezki Putra Hitipeuw
+- **NRP:** 2042251100
+- **Kelas:** 3C
+- **Departemen:** Teknik Instrumentasi
+- **Institusi:** Institut Teknologi Sepuluh Nopember (ITS)
+
 ## Tujuan P1
 
 Merancang rantai filter yang mempertahankan waktu transisi kelas kualitas. Selisih waktu transisi yang terdeteksi dari sinyal akan dibandingkan terhadap label TVC. Validasi wajib menggunakan **leave-one-cut-out**: satu potongan daging menjadi data uji, sedangkan potongan lainnya menjadi data latih.
