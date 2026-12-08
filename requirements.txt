@@ -1,0 +1,10 @@
+numpy
+scipy
+pandas
+openpyxl
+h5py
+scikit-learn
+matplotlib
+PySide6
+pytest
+maturin
