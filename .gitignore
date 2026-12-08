@@ -1,0 +1,32 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Raw and generated datasets (check redistribution rights before publishing)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/beef/.gitkeep
+
+# Build outputs
+target/
+dist/
+build/
+*.whl
+*.so
+*.dll
+*.dylib
+
+# Reports generated locally
+reports/figures/*.png
+reports/figures/*.pdf
