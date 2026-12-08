@@ -1,0 +1,10 @@
+[package]
+name = "enose-dsp"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "enose_dsp"
+crate-type = ["rlib", "cdylib"]
+
+[dependencies]
